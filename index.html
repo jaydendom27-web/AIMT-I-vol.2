@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>260513_AI 경영 T&amp;I_AI 빅3 경쟁구도_R52</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;800;900&display=swap');
+:root{
+  --blue:#003087;--blue2:#0F4C9A;--line:#D8E0EA;--text:#1F2937;--sub:#667085;--soft:#EEF3FA;--gold:#9B7E2E;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e8e8e8;font-family:'Noto Sans KR','Malgun Gothic',sans-serif;color:var(--text);font-size:12px;line-height:1.5}
+.page{width:794px;min-height:1123px;margin:28px auto;background:#fff;padding:28px 34px 26px;box-shadow:0 4px 24px rgba(0,0,0,.18);display:flex;flex-direction:column}
+.hd-header{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:6px}.hd-logo{font-size:22px;font-weight:900;color:#111;line-height:1;letter-spacing:-.03em}.hd-logo span{display:block;font-size:11px;font-weight:400;color:#8A94A6;margin-bottom:2px;letter-spacing:.05em}.hd-date{text-align:right;font-size:12px;font-weight:500;line-height:1.35}.hd-date .yr{display:block;font-size:11px;color:#8A94A6}.hd-rule{height:3px;background:var(--blue);margin-top:6px}.hd-rule2{height:1px;background:#C8D0DB;margin-bottom:13px}
+.doc-title-block{text-align:center;margin-bottom:10px}.doc-title{font-size:21px;font-weight:900;color:#111;line-height:1.25;letter-spacing:-.055em}.doc-subtitle{font-size:12px;color:#667085;margin-top:4px;line-height:1.42;letter-spacing:-.025em}
+.hero{border:1px solid #C9D7ED;border-left:6px solid var(--blue);border-radius:6px;background:linear-gradient(135deg,#F8FBFF 0%,#EEF4FC 100%);padding:12px 14px;margin-bottom:10px}.hero .label{font-size:10.5px;font-weight:900;color:var(--blue2);letter-spacing:.09em;margin-bottom:4px}.hero .title{font-size:17.3px;font-weight:900;color:#111;line-height:1.35;letter-spacing:-.045em}.hero .sub{margin-top:6px;font-size:11.8px;color:#3F4A59;line-height:1.45}.hero b,.hl{font-weight:900;color:#111}
+.section{margin-bottom:10px}.sec-title{display:flex;align-items:center;gap:7px;font-size:14.4px;font-weight:900;color:#111;margin-bottom:7px;letter-spacing:-.035em}.sec-title .bar{width:4px;height:16px;background:var(--blue);border-radius:2px;flex-shrink:0}.sec-title .note{margin-left:auto;font-size:10.5px;color:#8A94A6;font-weight:500;letter-spacing:0}
+.position-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}.pos-card{border:1px solid var(--line);border-radius:7px;background:#FBFCFE;padding:10px 10px;min-height:130px;display:flex;flex-direction:column}.pos-name{font-size:14.2px;font-weight:900;color:#111;letter-spacing:-.03em;margin-bottom:2px}.pos-main{font-size:14px;font-weight:900;color:#111;line-height:1.28;margin-bottom:5px;letter-spacing:-.04em}.pos-desc{font-size:10.8px;color:#4B5563;line-height:1.42;margin-top:auto}.tag{display:inline-block;font-size:9.6px;font-weight:900;border-radius:999px;padding:2px 6px;background:#EEF3FA;color:var(--blue);margin-bottom:5px}.tag.anth{background:#F7F0EA;color:#7A4E2A}.tag.goog{background:#EAF2FC;color:#0F4C9A}.pos-desc b{font-weight:900;color:#111}.sline{display:block;margin-top:3px}.sline:first-child{margin-top:0}.note-small{font-size:9.4px;color:#667085;line-height:1.45;margin-top:-4px;margin-bottom:8px;padding:0 2px}.note-small b{color:#111;font-weight:900}
+.compare-wrap{border:1px solid var(--line);border-radius:7px;overflow:hidden;background:#fff}.compare{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11.1px}.compare th{background:#EEF3FA;color:var(--blue);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:7px 9px;text-align:center;font-weight:900;line-height:1.3}.compare th:first-child{width:15.5%}.compare td{border-right:1px solid var(--line);border-bottom:1px solid #E7ECF3;padding:7px 9px;vertical-align:top;line-height:1.42;color:#364152;letter-spacing:-.012em}.compare tr:last-child td{border-bottom:0}.compare th:last-child,.compare td:last-child{border-right:0}.compare td.axis{background:#F9FBFD;font-weight:900;color:#111;text-align:center;vertical-align:middle;font-size:10.8px}.compare b{font-weight:900;color:#111}.compare .asset-label{display:block;font-size:9.4px;font-weight:900;color:#0F4C9A;margin-top:4px}.compare .asset-label:first-child{margin-top:0}.compare .mini-link{display:block;margin-top:5px;padding-top:4px;border-top:1px dashed #CDD6E3;font-size:9.2px;color:#667085;line-height:1.35}.compare .mini-link a{color:#0F4C9A;text-decoration:none;font-weight:800}.compare .mini-link a:hover{text-decoration:underline}
+.two-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:9px}.box{border:1px solid var(--line);border-radius:7px;background:#fff;overflow:hidden}.box-title{background:#F7FAFE;border-bottom:1px solid #E7ECF3;padding:7px 10px;font-size:12.8px;font-weight:900;color:#111;letter-spacing:-.03em}.box-body{padding:8px 10px}.q-list,.i-list{display:flex;flex-direction:column;gap:6px}.q{display:grid;grid-template-columns:82px 1fr;gap:8px;align-items:start;border:1px solid #E7ECF3;background:#FCFDFE;border-radius:6px;padding:7px 8px}.q .k{font-size:10.8px;font-weight:900;color:var(--blue);line-height:1.28;text-align:center;background:#EEF3FA;border-radius:4px;padding:5px 3px}.q .v{font-size:11.3px;color:#3F4A59;line-height:1.42}.q .v b{color:#111;font-weight:900}.ex{display:block;margin-top:3px;color:#475569}.ex-label{font-weight:900;color:#003087;margin-right:3px}
+.insight{display:grid;grid-template-columns:22px 1fr;gap:8px;border:1px solid #E7ECF3;background:#FCFDFE;border-radius:6px;padding:7px 9px}.insight .no{width:21px;height:21px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:900;line-height:1;margin-top:1px}.insight .it{font-size:11.7px;font-weight:900;color:#111;line-height:1.28;margin-bottom:2px;letter-spacing:-.025em}.insight .ib{font-size:11px;color:#4B5563;line-height:1.4;letter-spacing:-.012em}
+.final{border:1px solid #D7C894;border-left:6px solid var(--gold);border-radius:7px;background:#FDFBF5;padding:9px 13px;margin-top:0}.final .ft{font-size:10px;font-weight:900;color:#7A5C00;letter-spacing:.08em;margin-bottom:3px}.final .fb{font-size:13.8px;font-weight:900;color:#111;line-height:1.38;letter-spacing:-.035em}.final .fr{margin-top:7px;padding-top:7px;border-top:1px dashed #D7C894;font-size:12.2px;font-weight:700;color:#5A4612;line-height:1.45;letter-spacing:-.025em}.final .fr b{font-weight:900;color:#7A5C00}
+
+.refs{border:1px solid #D8E0EA;border-radius:7px;background:#F9FBFD;padding:8px 10px;margin-top:8px}
+.refs-title{font-size:11px;font-weight:900;color:#111;margin-bottom:5px;letter-spacing:-.02em}
+.refs-sub{font-size:9.6px;font-weight:900;color:var(--blue);margin:5px 0 3px;letter-spacing:-.02em}
+.refs-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px 12px}
+.refs-item{font-size:8.9px;color:#596577;line-height:1.4;letter-spacing:-.01em}
+.refs-item b{color:#111;font-weight:900}
+.refs-item a,.refs-article a{color:#0F4C9A;text-decoration:none;font-weight:800}
+.refs-item a:hover,.refs-article a:hover{text-decoration:underline}
+.refs-etc{font-size:8.9px;color:#596577;line-height:1.4;letter-spacing:-.01em}
+.refs-article{font-size:8.9px;color:#596577;line-height:1.4;letter-spacing:-.01em;margin-bottom:2px}
+.caution{font-size:8.9px;color:#667085;line-height:1.42;margin-top:5px;border-top:1px dashed #CDD6E3;padding-top:5px;letter-spacing:-.01em}
+.footer{margin-top:7px;padding-top:6px;border-top:1px solid #CCD4DF;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}.source{font-size:9.3px;color:#6B7280;line-height:1.42}.end{font-size:10.5px;font-weight:900;color:#111;white-space:nowrap}
+.timing{border:1px solid #C9D7ED;border-left:5px solid var(--blue2);border-radius:6px;background:#F4F8FD;padding:8px 12px;margin-bottom:9px;display:flex;align-items:center;gap:10px}.timing .tl{font-size:9.8px;font-weight:900;color:var(--blue2);letter-spacing:.08em;flex-shrink:0;padding:3px 8px;background:#fff;border-radius:4px;border:1px solid #C9D7ED}.timing .tb{font-size:11.6px;color:#1F2937;line-height:1.42;letter-spacing:-.02em}.timing .tb b{font-weight:900;color:#111}
+.btn-pdf{position:fixed;top:20px;right:20px;z-index:9999;background:#003087;color:#fff;font-family:'Noto Sans KR','Malgun Gothic',sans-serif;font-size:13px;font-weight:700;padding:10px 18px;border:none;border-radius:6px;box-shadow:0 4px 14px rgba(0,48,135,.35);cursor:pointer;letter-spacing:.01em;transition:background .15s,box-shadow .15s}.btn-pdf:hover{background:#0F4C9A;box-shadow:0 6px 18px rgba(0,48,135,.45)}
+@media (max-width:768px){body{font-size:15px;background:#fff}.refs-grid{grid-template-columns:1fr}.refs-item,.refs-etc,.caution{font-size:11px}.page{width:100%;min-height:auto;margin:0;padding:20px 16px;box-shadow:none}.hd-header{flex-direction:column;align-items:flex-start;gap:8px}.hd-date{text-align:left;font-size:14px}.doc-title{font-size:22px}.doc-subtitle{font-size:13px}.hero .title{font-size:18px}.hero .sub{font-size:14px}.position-grid,.two-grid{grid-template-columns:1fr}.pos-name{font-size:16px}.pos-main{font-size:16px}.pos-desc{font-size:13px}.compare{display:block;overflow-x:auto;white-space:nowrap;font-size:13px}.compare th,.compare td{padding:8px 10px}.compare th:first-child,.compare td.axis{min-width:110px}.sec-title{font-size:16px}.q .v,.insight .ib{font-size:13px}.q .k{font-size:12px}.insight .it{font-size:14px}.source{font-size:11px}.footer{align-items:flex-start;flex-direction:column}.btn-pdf{top:10px;right:10px;padding:6px 10px;font-size:12px}.timing{flex-direction:column;align-items:flex-start;gap:6px}.timing .tb{font-size:13px}.final .fr{font-size:13px}}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}@page{size:A4 portrait;margin:8mm 8mm 10mm 8mm}.page{width:100%;min-height:unset;margin:0;padding:0 1mm;box-shadow:none}.btn-pdf{display:none!important}.hero,.pos-card,.section,.compare-wrap,.box,.q,.insight,.final,.timing,.footer{break-inside:avoid;page-break-inside:avoid}}
+</style>
+</head>
+<body>
+<button class="btn-pdf" onclick="window.print()">📄 PDF로 저장</button>
+<div class="page">
+<div class="hd-header">
+<div class="hd-logo"><span>AI Trend &amp; Insight</span>AI 경영 T&amp;I</div>
+<div class="hd-date"><span class="yr">워크이노베이션센터 AI디자인랩</span>'26. 05</div>
+</div>
+<div class="hd-rule"></div><div class="hd-rule2"></div>
+<div class="doc-title-block">
+<div class="doc-title">AI 빅3사의 경쟁 구도: 누가 시장을 어떻게 장악하나</div>
+<div class="doc-subtitle">OpenAI는 사용자 접점을 넓히고, Anthropic은 전문성이 필요한 영역을 공략하며, Google은 기존 생태계 안에 AI를 내장하는 전략을 취하고 있습니다.</div>
+</div>
+<div class="hero">
+<div class="label">KEY MESSAGE</div>
+<div class="title">핵심은 <span class="hl">“최고 성능 모델”</span>보다, <span class="hl">“시장에서 선택받는 구조”</span>입니다.</div>
+<div class="sub">AI 빅3사의 경쟁은 최신 모델 성능에서 시작됩니다. 하지만 성능 우위가 영역별로 나뉘면서, 시장 주도권은 <b>서비스 확장력</b>, <b>생태계 장악력</b>, <b>장기 투자 여력</b>에서 갈리고 있습니다.</div>
+</div>
+<div class="section">
+<div class="sec-title"><span class="bar"></span>3사는 서로 다른 경로로 시장점유율을 넓히고 있습니다</div>
+<div class="position-grid">
+<div class="pos-card">
+<div class="pos-name">OpenAI</div><span class="tag">대중 접점 + 인프라 제휴</span>
+<div class="pos-main">ChatGPT 대중성을 기반으로, 인프라 파트너십을 통해 기업·공공 시장 확대</div>
+<div class="pos-desc">
+<span class="sline"><b>기반</b> ChatGPT 중심의 대중성과 개발자 접점</span>
+<span class="sline"><b>확장</b> Microsoft/Azure 등 인프라 파트너십</span>
+<span class="sline"><b>차별점</b> 먼저 넓게 퍼지고, 파트너 채널로 기업 시장에 진입</span>
+</div>
+</div>
+<div class="pos-card">
+<div class="pos-name">Anthropic</div><span class="tag anth">전문성 특화 기능 집중</span>
+<div class="pos-main">Claude Code·Design 등 특정 작업에 강한 기능으로 전문 영역 공략</div>
+<div class="pos-desc">
+<span class="sline"><b>기반</b> 개발자·분석가 등 전문 사용자층</span>
+<span class="sline"><b>확장</b> Claude Code·Design 등 특정 작업 특화</span>
+<span class="sline"><b>차별점</b> 범용 대중화보다 전문 작업에서 높은 활용도를 만드는 전략</span>
+</div>
+</div>
+<div class="pos-card">
+<div class="pos-name">Google</div><span class="tag goog">기존 사용자 생태계 활용</span>
+<div class="pos-main">Gemini를 기존 구글 서비스 안에 기본 기능으로 확산</div>
+<div class="pos-desc">
+<span class="sline"><b>기반</b> Search·Workspace·Android·Cloud 등</span>
+<span class="sline"><b>확장</b> 구글 사용 환경에 Gemini 내재화</span>
+<span class="sline"><b>차별점</b> 새 도구보다 이미 쓰는 환경에서 자연스럽게 쓰게 하는 전략</span>
+</div>
+</div>
+</div><div class="note-small"><b>컴퓨팅 비용</b>: 고성능 모델 학습·운영에 필요한 GPU/TPU, 데이터센터, 전력, 클라우드 비용입니다. 이 부담은 별도 비교표의 투자·인프라 항목에서 다룹니다.</div>
+</div>
+<div class="section">
+<div class="sec-title"><span class="bar"></span>빅3 항목별 비교: 무엇이 다른가</div>
+<div class="compare-wrap">
+<table class="compare">
+<thead><tr><th>구분</th><th>OpenAI</th><th>Anthropic</th><th>Google / Alphabet</th></tr></thead>
+<tbody>
+<tr>
+<td class="axis">출발 배경</td>
+<td>초기에는 비영리 연구기관 성격이 강했으나, ChatGPT 이후 <b>대중 AI 서비스 기업</b>으로 급성장</td>
+<td>OpenAI 출신 창업진이 <b>안전성·통제 가능성</b>을 강조하며 설립</td>
+<td>Gemini는 Google Brain·DeepMind 통합 이후 <b>구글 생태계 핵심 AI</b>로 확장</td>
+</tr>
+<tr>
+<td class="axis">최신 모델</td>
+<td><b>GPT-5.5</b></td>
+<td><b>Claude Opus 4.7</b> <span style="font-size:9.6px;color:#667085">(Mythos는 출시 전)</span></td>
+<td><b>Gemini 3.1 Pro</b></td>
+</tr>
+<tr>
+<td class="axis">시장 확장 자산</td>
+<td><b>고객층</b> 대중 사용자·개발자<br/><b>인프라</b> Microsoft/Azure 등 파트너십</td>
+<td><b>고객층</b> 개발자·분석가 등 전문 사용자<br/><b>인프라</b> AWS·Google Cloud·Azure 등 멀티 클라우드</td>
+<td><b>고객층</b> Search·Workspace·Android 기존 사용자<br/><b>인프라</b> Google Cloud·Vertex AI·TPU·데이터센터</td>
+</tr>
+<tr>
+<td class="axis">매출·수익성 규모</td>
+<td>2025 매출 <b>약 $13B</b><br/>추정 손실·현금소진 <b>약 $8~9B</b><br/><span style="font-size:9.6px;color:#667085">Reuters / The Information 보도 기준</span></td>
+<td>2025 매출 <b>약 $4.2B</b><br/>현금소진 <b>약 $3B</b><br/><span style="font-size:9.6px;color:#667085">WSJ / The Information 보도 기준 · 2025 말 ARR 약 $9B</span></td>
+<td>AI 분야 매출은 <b>분리 공시 없음</b><br/>2025 Alphabet 매출 <b>$402.8B</b><br/>영업이익 <b>$129.0B</b><br/><span style="font-size:9.6px;color:#667085">Alphabet 공식 공시 기준</span></td>
+</tr>
+<tr>
+<td class="axis">투자 전략<br/><span style="font-size:9.2px;color:#667085;font-weight:700">데이터센터·인프라</span></td>
+<td><b>외부 컴퓨팅 확보</b>가 핵심. GPU·데이터센터·클라우드 용량을 대형 파트너십으로 확보하는 전략<div class="mini-link">관련 기사: <a href="https://m.ddaily.co.kr/page/view/2026022407081731884" rel="noopener" target="_blank">디지털데일리, OpenAI 컴퓨팅 투자 전망</a></div></td>
+<td><b>복수 공급망 확보</b>가 핵심. AWS·Google/Broadcom TPU·NVIDIA GPU 등을 병행해 Claude 수요에 대응<div class="mini-link">관련 기사: <a href="https://biz.chosun.com/it-science/ict/2026/04/09/P4OL57275RAV3GA5352ONGDVQI/" rel="noopener" target="_blank">조선비즈, Anthropic 3.5GW TPU 인프라</a></div></td>
+<td><b>자체 인프라 투자</b>가 핵심. TPU·데이터센터·전력·Google Cloud를 직접 확장해 AI 수요를 흡수<div class="mini-link">관련 기사: <a href="https://www.yna.co.kr/view/AKR20260430051300009" rel="noopener" target="_blank">연합뉴스, AI 데이터센터 수요와 CAPEX 확대</a></div></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="section">
+<div class="box">
+<div class="box-title">비교 결과: 무엇이 다르게 보이나</div>
+<div class="box-body">
+<div class="q-list">
+<div class="q"><div class="k">모델 성능</div><div class="v"><b>성능은 단일 1위가 아니라 영역별 우위로 갈립니다.</b><br/>OpenAI는 범용 추론과 대중 서비스 완성도, Anthropic은 Claude Code 중심의 코딩 에이전트·장문맥·전문 작업, Google은 멀티모달·대규모 데이터 연계에 강점이 있습니다.<span class="ex"><span class="ex-label">해석</span> 에이전트형 코딩은 Anthropic 쪽 우위가 뚜렷하며, OpenAI는 범용성과 대중 접점이 강점입니다.</span></div></div>
+<div class="q"><div class="k">서비스 확장력</div><div class="v"><b>OpenAI는 폭, Anthropic은 깊이가 강합니다.</b><br/>OpenAI는 ChatGPT·API로 넓은 접점을 만들고, Anthropic은 Claude Code·Design처럼 특정 작업에 강한 기능으로 전문 사용을 늘립니다.<span class="ex"><span class="ex-label">해석</span> 대중 확산은 OpenAI, 전문 기능 확장은 Anthropic이 두드러집니다.</span></div></div>
+<div class="q"><div class="k">생태계 장악력</div><div class="v"><b>현재 우위는 Google입니다.</b><br/>Gemini를 Search·Workspace·Android·Cloud 등 기존 사용자 환경에 바로 넣을 수 있습니다.<span class="ex"><span class="ex-label">해석</span> 사용자가 새 도구를 배우기보다 이미 쓰는 구글 서비스 안에서 AI를 접하게 됩니다.</span></div></div>
+<div class="q"><div class="k">장기 투자 여력</div><div class="v"><b>현재 우위는 Google입니다.</b><br/>OpenAI·Anthropic은 외부 컴퓨팅 확보 비중이 크지만, Google은 Cloud·TPU·데이터센터·현금흐름을 함께 갖추고 있습니다.<span class="ex"><span class="ex-label">해석</span> 경쟁이 길어질수록 데이터센터·전력·칩 투자를 직접 감당하는 구조가 유리합니다.</span></div></div>
+</div>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="box">
+<div class="box-title">경영 시사점</div>
+<div class="box-body">
+<div class="i-list">
+
+<div class="insight"><div class="no">1</div><div><div class="it">AI 인프라는 건설사의 실질적인 사업 기회입니다.</div><div class="ib">AI 경쟁이 커질수록 데이터센터, 전력, 냉각, 부지, 친환경 전력 연계 수요가 함께 늘어납니다. 건설사 입장에서는 단순 지원시설이 아니라, 중장기 핵심 사업으로 볼 필요가 있습니다.</div></div></div>
+<div class="insight"><div class="no">2</div><div><div class="it">회사의 전문 도메인 영역 AI 적용은 기준과 체계가 먼저입니다.</div><div class="ib">빅3는 강점과 비용 구조가 다릅니다. 회사의 전문 도메인에 AI를 적용할 때는 한 회사에 몰입하기보다, 과제별 모델 판단 기준과 연결 인프라, 보안·데이터 거버넌스를 먼저 갖춰야 합니다.</div></div></div>
+</div>
+</div>
+</div>
+</div>
+<div class="final">
+<div class="ft">FINAL MESSAGE</div>
+<div class="fb">AI 시장 경쟁의 핵심은 단순한 모델 성능 우선순위가 아닙니다. OpenAI는 넓게 확장하고, Anthropic은 깊게 파고들고, Google은 기존 생태계 안에 AI를 넣고 있습니다.</div>
+<div class="fr">결국 주도권은 누가 더 넓은 사용자 기반을 확보하고, 강점을 살릴 시장을 만들며, 인프라 투자를 오래 버틸 수 있느냐에서 갈립니다. 지속 성장 가능성이 높은 이 시장에서, 우리는 AI 기업을 단순한 모델 공급자가 아니라 전략 파트너로 봐야 하며, AI 인프라 확대를 새로운 사업 기회로 바라봐야 하겠습니다.</div>
+</div>
+<div class="refs">
+<div class="refs-title">참고자료</div>
+<div class="refs-sub">Main 자료</div>
+<div class="refs-grid">
+<div class="refs-item"><b>Stanford HAI</b>, <a href="https://hai.stanford.edu/ai-index/2026-ai-index-report" rel="noopener" target="_blank"><i>2026 AI Index Report</i></a> — 최상위 모델 성능 수렴, AI 확산과 거버넌스 흐름.</div>
+<div class="refs-item"><b>OpenAI·Microsoft</b> — <a href="https://openai.com/index/next-chapter-of-microsoft-openai-partnership/" rel="noopener" target="_blank">Microsoft-OpenAI 파트너십</a>, <a href="https://openai.com/index/openai-launches-the-deployment-company/" rel="noopener" target="_blank">OpenAI Deployment Company</a>, <a href="https://openai.com/index/announcing-the-stargate-project/" rel="noopener" target="_blank">Stargate Project</a>.</div>
+<div class="refs-item"><b>Anthropic</b> — <a href="https://www.anthropic.com/product/claude-code" rel="noopener" target="_blank">Claude Code</a>, <a href="https://www.anthropic.com/news/claude-design-anthropic-labs" rel="noopener" target="_blank">Claude Design</a>, <a href="https://www.anthropic.com/news/finance-agents" rel="noopener" target="_blank">Financial Services Agents</a>, <a href="https://www.anthropic.com/news/statement-department-of-war" rel="noopener" target="_blank">DoW 관련 성명</a>.</div>
+<div class="refs-item"><b>Google·Alphabet</b> — <a href="https://deepmind.google/models/model-cards/gemini-3-1-pro/" rel="noopener" target="_blank">Gemini 3.1 Pro Model Card</a>, <a href="https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Fourth-Quarter-2025-and-Fiscal-Year-Results-2026-KEvZIMKBLS/default.aspx" rel="noopener" target="_blank">Alphabet FY2025 Earnings</a>.</div>
+<div class="refs-item"><b>시장·재무 자료</b> — <a href="https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/" rel="noopener" target="_blank">Menlo Ventures Enterprise AI Report</a>, <a href="https://gs.statcounter.com/ai-chatbot-market-share" rel="noopener" target="_blank">Statcounter AI Chatbot Market Share</a>, <a href="https://www.reuters.com/technology/openais-first-half-revenue-rises-16-about-43-billion-information-reports-2025-09-30/" rel="noopener" target="_blank">Reuters(OpenAI 매출·현금소진)</a>, <a href="https://www.anthropic.com/news/google-broadcom-partnership-compute" rel="noopener" target="_blank">Anthropic-Google·Broadcom 컴퓨팅 협력</a>, <a href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx" rel="noopener" target="_blank">Alphabet 2026 CAPEX 전망</a>.</div>
+</div>
+<div class="refs-sub">그 외 자료</div>
+<div class="refs-etc">Reuters·Bloomberg·FT·Washington Post·Wired 등 외신과 국내 보도는 투자 규모, 기업가치, 국방부·보안 이슈, AI 원칙 변화 등 시장 동향 확인용으로 활용.</div>
+<div class="caution">주: OpenAI·Anthropic은 비상장사로 GAAP 감사 재무제표가 제한적입니다. 표의 매출·현금소진 수치는 Reuters·WSJ·The Information 등 언론 보도 기반 추정치이며, Alphabet 수치는 공식 공시 기준입니다. Alphabet은 AI 분야 매출을 별도 분리 공시하지 않으므로 전체 실적과 Google Cloud 실적을 참고 지표로 사용했습니다. </div>
+</div>
+<div class="footer">
+
+<div class="end">끝.</div>
+</div>
+</div>
+</body>
+</html>
